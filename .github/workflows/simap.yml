@@ -2,7 +2,7 @@ name: SIMAP-Abruf
 
 on:
   schedule:
-    - cron: '45 2 * * *'   # täglich 03:45 Winterzeit / 04:45 Sommerzeit (Zürich)
+    - cron: '15 0 * * *'   # täglich 01:15 Winterzeit / 02:15 Sommerzeit (Zürich)
   workflow_dispatch:        # «Run workflow» zum Testen von Hand
 
 permissions:
